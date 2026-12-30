@@ -2223,3 +2223,7 @@ cid,os,cpu,osversion,browser,notes
 2222,Mac,,')) or 1=0 or (('1'='0,,
 2223,Mac,,'))) or 1=1 or ((('1'='1,,
 2224,Mac,,'))) or 1=0 or ((('1'='0,,
+2225,,,,,
+2226,,,,,
+2227,Mac,Apple M2,Tahoe 26.2,Safari,Jeff's Laptop
+1,Mac,Apple M2,Tahoe 26.2,Safari,Jeff's Laptop
